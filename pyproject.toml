@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linode-cloud-inventory"
+version = "0.1.0"
+description = "A read-only CLI for filtering and exporting Linode instance inventory"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["linode-api4>=5,<6", "requests>=2.32,<3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+linode-inventory = "linode_inventory.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

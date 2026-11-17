@@ -1,0 +1,5 @@
+[
+  {"id": 103, "label": "demo-worker", "region": "us-southeast", "status": "running", "plan": "g6-nanode-1"},
+  {"id": 101, "label": "demo-web", "region": "in-maa", "status": "running", "plan": "g6-nanode-1"},
+  {"id": 102, "label": "demo-staging", "region": "in-maa", "status": "offline", "plan": "g6-nanode-1"}
+]
